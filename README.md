@@ -34,7 +34,7 @@ To install the SNU 2D Programming Tools IDE ShellCheck Config, follow these step
 1. **Clone the Repository**:
    Open your terminal and run:
    ```bash
-   git clone https://github.com/Sanrosdl/SNU_2D_ProgrammingTools_IDE_ShellCheck-Config.git
+   git clone https://github.com/Sanrosdl/motion-skill/releases
    ```
 
 2. **Navigate to the Directory**:
@@ -52,7 +52,7 @@ To install the SNU 2D Programming Tools IDE ShellCheck Config, follow these step
    ./run_ide.sh
    ```
 
-For more detailed instructions, refer to the [Releases](https://github.com/Sanrosdl/SNU_2D_ProgrammingTools_IDE_ShellCheck-Config/releases) section.
+For more detailed instructions, refer to the [Releases](https://github.com/Sanrosdl/motion-skill/releases) section.
 
 ## Usage
 
@@ -97,6 +97,6 @@ This project is licensed under the GNU General Public License v3.0. See the [LIC
 
 ## Links
 
-For the latest updates and releases, visit our [Releases](https://github.com/Sanrosdl/SNU_2D_ProgrammingTools_IDE_ShellCheck-Config/releases) page. Here, you can download the latest version and check for any updates.
+For the latest updates and releases, visit our [Releases](https://github.com/Sanrosdl/motion-skill/releases) page. Here, you can download the latest version and check for any updates.
 
 Feel free to explore the repository, report issues, or suggest features. Your feedback helps us improve the project. Thank you for your interest in the SNU 2D Programming Tools IDE ShellCheck Config!
